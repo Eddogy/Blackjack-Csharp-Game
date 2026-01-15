@@ -1,0 +1,86 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- PAGRINDINIS NUSTATYMAI                                                  -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    
+    <!-- Išvesties tipas: Windows Forms aplikacija -->
+    <OutputType>WinExe</OutputType>
+    
+    <!-- Target framework: .NET 8.0 -->
+    <TargetFramework>net8.0-windows</TargetFramework>
+    
+    <!-- Windows Forms palaikymas -->
+    <UseWindowsForms>true</UseWindowsForms>
+    
+    <!-- Nullable reference types -->
+    <Nullable>enable</Nullable>
+    
+    <!-- Implicit usings (automatiniai using statements) -->
+    <ImplicitUsings>enable</ImplicitUsings>
+    
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- KODO ANALIZĖ                                                            -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    
+    <!-- Analizės lygis: Recommended (rekomenduojamas) -->
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    
+    <!-- Traktuoti įspėjimus kaip klaidas (0 warnings politika) -->
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- PROGRAMOS INFORMACIJA                                                   -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    
+    <!-- Programos pavadinimas -->
+    <AssemblyTitle>Blackjack</AssemblyTitle>
+    
+    <!-- Produkto pavadinimas -->
+    <Product>Blackjack</Product>
+    
+    <!-- Autorius -->
+    <Authors>Edgaras Mitkus</Authors>
+    
+    <!-- Aprašymas -->
+    <Description>Blackjack žaidimas su 6 kaladžių batu, 3:2 blackjack išmoka, insurance, split ir cash out funkcijomis.</Description>
+    
+    <!-- Versija -->
+    <Version>1.0.0</Version>
+    
+    <!-- Copyright -->
+    <Copyright>© 2025 Edgaras Mitkus</Copyright>
+    
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    <!-- KOMPILIAVIMO NUSTATYMAI                                                 -->
+    <!-- ═══════════════════════════════════════════════════════════════════════ -->
+    
+    <!-- Platformos tikslas (Any CPU) -->
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    
+    <!-- Aplikacijos ikona (jei yra) -->
+    <!-- <ApplicationIcon>icon.ico</ApplicationIcon> -->
+    
+  </PropertyGroup>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  <!-- DEBUG KONFIGŪRACIJA                                                         -->
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
+    <!-- Detalūs įspėjimai -->
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  <!-- RELEASE KONFIGŪRACIJA                                                       -->
+  <!-- ═══════════════════════════════════════════════════════════════════════════ -->
+  
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
+    <!-- Optimizacijos -->
+    <Optimize>true</Optimize>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+
+</Project>
